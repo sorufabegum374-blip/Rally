@@ -1,0 +1,23 @@
+{
+  "name": "com.earthhorizon.editor",
+  "rootNamespace": "EarthHorizon.Editor",
+  "references": [
+    "com.earthhorizon.core",
+    "Unity.Addressables.Editor",
+    "Unity.Addressables",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Universal.Editor",
+    "Unity.RenderPipelines.Core.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+  "name": "com.earthhorizon.core",
+  "rootNamespace": "EarthHorizon",
+  "references": [
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

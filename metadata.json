@@ -1,0 +1,6 @@
+{
+  "name": "Earth Horizon",
+  "description": "Photorealistic open-world 3D driving and exploration experience spanning Bangladesh and iconic global regions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
